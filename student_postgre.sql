@@ -49,4 +49,4 @@ VALUES
 (4, 2, 3),
 (5, 1, 1);
 
-
+SELECT * FROM order_items;
